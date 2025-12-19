@@ -1,0 +1,731 @@
+======================================================================
+📊 ОТЧЁТ ПО АНАЛИЗУ КОРПУСА ТЕКСТОВ
+======================================================================
+
+📈 ОБЩАЯ СТАТИСТИКА:
+----------------------------------------------------------------------
+  Всего текстов в корпусе: 70
+  Всего слов: 4972
+  Всего уникальных слов: 3521
+  Средний Type-Token Ratio (TTR): 0.733
+
+📄 ДЕТАЛЬНАЯ СТАТИСТИКА ПО ФАЙЛАМ:
+----------------------------------------------------------------------
+
+1. 01.dickinson.txt
+   Название: Much Madness is divinest Sense
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 53
+   Уникальных слов: 32
+   TTR: 0.604
+   Среднее длина слова: 4.057
+   Самое длинное слово: straightway
+
+2. 02.dickinson.txt
+   Название: All overgrown by cunning moss
+   Автор: Emily Dickinson
+   Год: 1859
+   Слов: 70
+   Уникальных слов: 53
+   TTR: 0.757
+   Среднее длина слова: 4.486
+   Самое длинное слово: interspersed
+
+3. 03.dickinson.txt
+   Название: I never lost as much but twice
+   Автор: Emily Dickinson
+   Год: 1858
+   Слов: 39
+   Уникальных слов: 35
+   TTR: 0.897
+   Среднее длина слова: 4.308
+   Самое длинное слово: descending
+
+4. 04.dickinson.txt
+   Название: Never Saw a Moor
+   Автор: Emily Dickinson
+   Год: 1864
+   Слов: 50
+   Уникальных слов: 35
+   TTR: 0.7
+   Среднее длина слова: 3.52
+   Самое длинное слово: heather
+
+5. 05.dickinson.txt
+   Название: The Lost Jewel
+   Автор: Emily Dickinson
+   Год: 1860
+   Слов: 47
+   Уникальных слов: 36
+   TTR: 0.766
+   Среднее длина слова: 3.915
+   Самое длинное слово: remembrance
+
+6. 06.dickinson.txt
+   Название: My Life had stood - a Loaded Gun
+   Автор: Emily Dickinson
+   Год: 1863
+   Слов: 75
+   Уникальных слов: 54
+   TTR: 0.72
+   Среднее длина слова: 3.68
+   Самое длинное слово: identified
+
+7. 07.dickinson.txt
+   Название: The Wind's Visit
+   Автор: Emily Dickinson
+   Год: 1861
+   Слов: 105
+   Уникальных слов: 76
+   TTR: 0.724
+   Среднее длина слова: 4.267
+   Самое длинное слово: countenance
+
+8. 08.dickinson.txt
+   Название: It was not death, for I stood up
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 137
+   Уникальных слов: 97
+   TTR: 0.708
+   Среднее длина слова: 4.292
+   Самое длинное слово: everything
+
+9. 09.dickinson.txt
+   Название: The outlet
+   Автор: Emily Dickinson
+   Год: 1860
+   Слов: 33
+   Уникальных слов: 29
+   TTR: 0.879
+   Среднее длина слова: 4.364
+   Самое длинное слово: graciously
+
+10. 10.dickinson.txt
+   Название: Beclouded
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 49
+   Уникальных слов: 44
+   TTR: 0.898
+   Среднее длина слова: 4.102
+   Самое длинное слово: Travelling
+
+11. 11.dickinson.txt
+   Название: Summer Shower
+   Автор: Emily Dickinson
+   Год: 1865
+   Слов: 107
+   Уникальных слов: 68
+   TTR: 0.636
+   Среднее длина слова: 4.121
+   Самое длинное слово: Conjectured
+
+12. 12.dickinson.txt
+   Название: If I Can Stop One Heart From Breaking
+   Автор: Emily Dickinson
+   Год: 1864
+   Слов: 50
+   Уникальных слов: 30
+   TTR: 0.6
+   Среднее длина слова: 3.7
+   Самое длинное слово: Breaking
+
+13. 13.dickinson.txt
+   Название: A bird came down the walk
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 114
+   Уникальных слов: 83
+   TTR: 0.728
+   Среднее длина слова: 4.237
+   Самое длинное слово: butterflies
+
+14. 14.dickinson.txt
+   Название: A Word
+   Автор: Emily Dickinson
+   Год: 1865
+   Слов: 22
+   Уникальных слов: 18
+   TTR: 0.818
+   Среднее длина слова: 3.227
+   Самое длинное слово: Begins
+
+15. 15.dickinson.txt
+   Название: As Children Bid the Guest Goodnight
+   Автор: Emily Dickinson
+   Год: 1859
+   Слов: 50
+   Уникальных слов: 38
+   TTR: 0.76
+   Среднее длина слова: 4.76
+   Самое длинное слово: nightgowns
+
+16. 16.dickinson.txt
+   Название: A Day
+   Автор: Emily Dickinson
+   Год: 1860
+   Слов: 104
+   Уникальных слов: 74
+   TTR: 0.712
+   Среднее длина слова: 3.952
+   Самое длинное слово: Squirrels
+
+17. 17.dickinson.txt
+   Название: The Pedigree of Honey
+   Автор: Emily Dickinson
+   Год: 1863
+   Слов: 22
+   Уникальных слов: 17
+   TTR: 0.773
+   Среднее длина слова: 4.364
+   Самое длинное слово: aristocracy
+
+18. 18.dickinson.txt
+   Название: Perhaps You'd Like to Buy a Flower
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 60
+   Уникальных слов: 46
+   TTR: 0.767
+   Среднее длина слова: 4.25
+   Самое длинное слово: daffodil
+
+19. 19.dickinson.txt
+   Название: A Drop fell on the Apple Tree
+   Автор: Emily Dickinson
+   Год: 1864
+   Слов: 111
+   Уникальных слов: 65
+   TTR: 0.586
+   Среднее длина слова: 3.775
+   Самое длинное слово: Conjectured
+
+20. 20.dickinson.txt
+   Название: The Moon
+   Автор: Emily Dickinson
+   Год: 1863
+   Слов: 129
+   Уникальных слов: 76
+   TTR: 0.589
+   Среднее длина слова: 3.829
+   Самое длинное слово: privilege
+
+21. 21.dickinson.txt
+   Название: Indian Summer
+   Автор: Emily Dickinson
+   Год: 1859
+   Слов: 110
+   Уникальных слов: 75
+   TTR: 0.682
+   Среднее длина слова: 4.273
+   Самое длинное слово: plausibility
+
+22. 22.dickinson.txt
+   Название: Evening
+   Автор: Emily Dickinson
+   Год: 1865
+   Слов: 69
+   Уникальных слов: 51
+   TTR: 0.739
+   Среднее длина слова: 4.101
+   Самое длинное слово: Hemispheres
+
+23. 23.dickinson.txt
+   Название: Autumn
+   Автор: Emily Dickinson
+   Год: 1863
+   Слов: 52
+   Уникальных слов: 39
+   TTR: 0.75
+   Среднее длина слова: 3.962
+   Самое длинное слово: fashioned
+
+24. 24.dickinson.txt
+   Название: The Snake
+   Автор: Emily Dickinson
+   Год: 1865
+   Слов: 137
+   Уникальных слов: 93
+   TTR: 0.679
+   Среднее длина слова: 3.912
+   Самое длинное слово: Occasionally
+
+25. 25.dickinson.txt
+   Название: The Butterfly's Day
+   Автор: Emily Dickinson
+   Год: 1864
+   Слов: 138
+   Уникальных слов: 84
+   TTR: 0.609
+   Среднее длина слова: 4.703
+   Самое длинное слово: notwithstanding
+
+26. 26.dickinson.txt
+   Название: A sepal, petal, and a thorn
+   Автор: Emily Dickinson
+   Год: 1858
+   Слов: 36
+   Уникальных слов: 24
+   TTR: 0.667
+   Среднее длина слова: 3.028
+   Самое длинное слово: common
+
+27. 27.dickinson.txt
+   Название: Fringed Gentian
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 79
+   Уникальных слов: 49
+   TTR: 0.62
+   Среднее длина слова: 4.114
+   Самое длинное слово: condition
+
+28. 28.dickinson.txt
+   Название: Morning
+   Автор: Emily Dickinson
+   Год: 1863
+   Слов: 78
+   Уникальных слов: 56
+   TTR: 0.718
+   Среднее длина слова: 4.154
+   Самое длинное слово: mountains
+
+29. 29.dickinson.txt
+   Название: The Snow
+   Автор: Emily Dickinson
+   Год: 1863
+   Слов: 116
+   Уникальных слов: 77
+   TTR: 0.664
+   Среднее длина слова: 4.147
+   Самое длинное слово: Recordless
+
+30. 30.dickinson.txt
+   Название: The Sea
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 20
+   Уникальных слов: 18
+   TTR: 0.9
+   Среднее длина слова: 4.2
+   Самое длинное слово: Everywhere
+
+31. 31.dickinson.txt
+   Название: Forbidden Fruit
+   Автор: Emily Dickinson
+   Год: 1858
+   Слов: 77
+   Уникальных слов: 45
+   TTR: 0.584
+   Среднее длина слова: 4.455
+   Самое длинное слово: interdicted
+
+32. 32.dickinson.txt
+   Название: The Woodpecker
+   Автор: Emily Dickinson
+   Год: 1865
+   Слов: 24
+   Уникальных слов: 21
+   TTR: 0.875
+   Среднее длина слова: 3.917
+   Самое длинное слово: Woodpecker
+
+33. 33.dickinson.txt
+   Название: This Is My Letter To the World
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 55
+   Уникальных слов: 34
+   TTR: 0.618
+   Среднее длина слова: 3.945
+   Самое длинное слово: countrymen
+
+34. 34.dickinson.txt
+   Название: Hope
+   Автор: Emily Dickinson
+   Год: 1861
+   Слов: 86
+   Уникальных слов: 51
+   TTR: 0.593
+   Среднее длина слова: 3.814
+   Самое длинное слово: strangest
+
+35. 35.dickinson.txt
+   Название: May-flower
+   Автор: Emily Dickinson
+   Год: 1860
+   Слов: 52
+   Уникальных слов: 34
+   TTR: 0.654
+   Среднее длина слова: 4.269
+   Самое длинное слово: forswears
+
+36. 36.dickinson.txt
+   Название: The Saddest Noise, the Sweetest Noise
+   Автор: Emily Dickinson
+   Год: 1864
+   Слов: 117
+   Уникальных слов: 79
+   TTR: 0.675
+   Среднее длина слова: 4.436
+   Самое длинное слово: dangerously
+
+37. 37.dickinson.txt
+   Название: A Slash of Blue
+   Автор: Emily Dickinson
+   Год: 1861
+   Слов: 56
+   Уникальных слов: 35
+   TTR: 0.625
+   Среднее длина слова: 3.661
+   Самое длинное слово: Trousers
+
+38. 38.dickinson.txt
+   Название: Old-Fashioned
+   Автор: Emily Dickinson
+   Год: 1865
+   Слов: 191
+   Уникальных слов: 129
+   TTR: 0.675
+   Среднее длина слова: 4.335
+   Самое длинное слово: masquerade
+
+39. 39.dickinson.txt
+   Название: Have you got a brook in your little heart
+   Автор: Emily Dickinson
+   Год: 1859
+   Слов: 98
+   Уникальных слов: 72
+   TTR: 0.735
+   Среднее длина слова: 4.388
+   Самое длинное слово: blushing
+
+40. 40.dickinson.txt
+   Название: How Still the Bells in Steeples Stand
+   Автор: Emily Dickinson
+   Год: 1865
+   Слов: 29
+   Уникальных слов: 20
+   TTR: 0.69
+   Среднее длина слова: 4.483
+   Самое длинное слово: Steeples
+
+41. 41.dickinson.txt
+   Название: Dawn
+   Автор: Emily Dickinson
+   Год: 1860
+   Слов: 26
+   Уникальных слов: 22
+   TTR: 0.846
+   Среднее длина слова: 3.923
+   Самое длинное слово: Feathers
+
+42. 42.dickinson.txt
+   Название: The Robin is the One
+   Автор: Emily Dickinson
+   Год: 1865
+   Слов: 67
+   Уникальных слов: 37
+   TTR: 0.552
+   Среднее длина слова: 4.209
+   Самое длинное слово: speechless
+
+43. 43.dickinson.txt
+   Название: A Service of Song
+   Автор: Emily Dickinson
+   Год: 1861
+   Слов: 85
+   Уникальных слов: 56
+   TTR: 0.659
+   Среднее длина слова: 4.094
+   Самое длинное слово: Chorister
+
+44. 44.dickinson.txt
+   Название: The Duties of the Wind are Few
+   Автор: Emily Dickinson
+   Год: 1869
+   Слов: 29
+   Уникальных слов: 20
+   TTR: 0.69
+   Среднее длина слова: 4.172
+   Самое длинное слово: Establish
+
+45. 45.dickinson.txt
+   Название: Proof
+   Автор: Emily Dickinson
+   Год: 1860
+   Слов: 57
+   Уникальных слов: 35
+   TTR: 0.614
+   Среднее длина слова: 3.842
+   Самое длинное слово: Immortality
+
+46. 46.dickinson.txt
+   Название: Sweet is the Swamp With its Secrets
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 50
+   Уникальных слов: 37
+   TTR: 0.74
+   Среднее длина слова: 4.32
+   Самое длинное слово: enthralling
+
+47. 47.dickinson.txt
+   Название: Nature is What we See
+   Автор: Emily Dickinson
+   Год: 1863
+   Слов: 76
+   Уникальных слов: 36
+   TTR: 0.474
+   Среднее длина слова: 3.895
+   Самое длинное слово: Simplicity
+
+48. 48.dickinson.txt
+   Название: I'm Nobody! Who Are You?
+   Автор: Emily Dickinson
+   Год: 1861
+   Слов: 57
+   Уникальных слов: 38
+   TTR: 0.667
+   Среднее длина слова: 3.982
+   Самое длинное слово: advertise
+
+49. 49.dickinson.txt
+   Название: The white heat
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 81
+   Уникальных слов: 67
+   TTR: 0.827
+   Среднее длина слова: 4.938
+   Самое длинное слово: conditions
+
+50. 50.dickinson.txt
+   Название: Triumphant
+   Автор: Emily Dickinson
+   Год: 1863
+   Слов: 67
+   Уникальных слов: 53
+   TTR: 0.791
+   Среднее длина слова: 5.134
+   Самое длинное слово: territories
+
+51. 51.dickinson.txt
+   Название: The test
+   Автор: Emily Dickinson
+   Год: 1861
+   Слов: 73
+   Уникальных слов: 59
+   TTR: 0.808
+   Среднее длина слова: 3.918
+   Самое длинное слово: discipline
+
+52. 52.dickinson.txt
+   Название: Escape
+   Автор: Emily Dickinson
+   Год: 1859
+   Слов: 40
+   Уникальных слов: 34
+   TTR: 0.85
+   Среднее длина слова: 4.475
+   Самое длинное слово: expectation
+
+53. 53.dickinson.txt
+   Название: Compensation
+   Автор: Emily Dickinson
+   Год: 1859
+   Слов: 35
+   Уникальных слов: 32
+   TTR: 0.914
+   Среднее длина слова: 5.2
+   Самое длинное слово: Compensation
+
+54. 54.dickinson.txt
+   Название: The Secret
+   Автор: Emily Dickinson
+   Год: 1859
+   Слов: 45
+   Уникальных слов: 35
+   TTR: 0.778
+   Среднее длина слова: 4.778
+   Самое длинное слово: behooveth
+
+55. 55.dickinson.txt
+   Название: The martyrs
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 56
+   Уникальных слов: 42
+   TTR: 0.75
+   Среднее длина слова: 5.339
+   Самое длинное слово: everlasting
+
+56. 56.dickinson.txt
+   Название: Rouge et noir
+   Автор: Emily Dickinson
+   Год: 1859
+   Слов: 39
+   Уникальных слов: 38
+   TTR: 0.974
+   Среднее длина слова: 4.487
+   Самое длинное слово: breathless
+
+57. 57.dickinson.txt
+   Название: Is Heaven a physician?
+   Автор: Emily Dickinson
+   Год: 1864
+   Слов: 35
+   Уникальных слов: 28
+   TTR: 0.8
+   Среднее длина слова: 4.371
+   Самое длинное слово: unavailable
+
+58. 58.dickinson.txt
+   Название: Almost!
+   Автор: Emily Dickinson
+   Год: 1864
+   Слов: 42
+   Уникальных слов: 35
+   TTR: 0.833
+   Среднее длина слова: 4.929
+   Самое длинное слово: unsuspected
+
+59. 59.dickinson.txt
+   Название: The return
+   Автор: Emily Dickinson
+   Год: 1861
+   Слов: 82
+   Уникальных слов: 60
+   TTR: 0.732
+   Среднее длина слова: 4.524
+   Самое длинное слово: Transporting
+
+60. 60.dickinson.txt
+   Название: In a library
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 144
+   Уникальных слов: 105
+   TTR: 0.729
+   Среднее длина слова: 4.59
+   Самое длинное слово: competitions
+
+61. 61.dickinson.txt
+   Название: Too much
+   Автор: Emily Dickinson
+   Год: 1866
+   Слов: 134
+   Уникальных слов: 91
+   TTR: 0.679
+   Среднее длина слова: 4.619
+   Самое длинное слово: circumference
+
+62. 62.dickinson.txt
+   Название: Shipwreck
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 60
+   Уникальных слов: 50
+   TTR: 0.833
+   Среднее длина слова: 4.5
+   Самое длинное слово: Shipwreck
+
+63. 63.dickinson.txt
+   Название: The lonely house
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 174
+   Уникальных слов: 131
+   TTR: 0.753
+   Среднее длина слова: 4.5
+   Самое длинное слово: chanticleer
+
+64. 64.dickinson.txt
+   Название: Experiment to me
+   Автор: Emily Dickinson
+   Год: 1863
+   Слов: 35
+   Уникальных слов: 30
+   TTR: 0.857
+   Среднее длина слова: 4.2
+   Самое длинное слово: Experiment
+
+65. 65.dickinson.txt
+   Название: The mystery of pain
+   Автор: Emily Dickinson
+   Год: 1863
+   Слов: 46
+   Уникальных слов: 37
+   TTR: 0.804
+   Среднее длина слова: 4.261
+   Самое длинное слово: enlightened
+
+66. 66.dickinson.txt
+   Название: My country's wardrobe
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 46
+   Уникальных слов: 42
+   TTR: 0.913
+   Среднее длина слова: 5.065
+   Самое длинное слово: Disparagement
+
+67. 67.dickinson.txt
+   Название: Portraits are to daily faces
+   Автор: Emily Dickinson
+   Год: 1860
+   Слов: 19
+   Уникальных слов: 17
+   TTR: 0.895
+   Среднее длина слова: 4.211
+   Самое длинное слово: Portraits
+
+68. 68.dickinson.txt
+   Название: A shady friend for torrid days
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 59
+   Уникальных слов: 45
+   TTR: 0.763
+   Среднее длина слова: 4.593
+   Самое длинное слово: temperature
+
+69. 69.dickinson.txt
+   Название: With a flower
+   Автор: Emily Dickinson
+   Год: 1864
+   Слов: 45
+   Уникальных слов: 34
+   TTR: 0.756
+   Среднее длина слова: 4.6
+   Самое длинное слово: unsuspecting
+
+70. 70.dickinson.txt
+   Название: Sight
+   Автор: Emily Dickinson
+   Год: 1862
+   Слов: 121
+   Уникальных слов: 83
+   TTR: 0.686
+   Среднее длина слова: 4.099
+   Самое длинное слово: Incautious
+
+======================================================================
+📌 ВЫВОДЫ И ИНТЕРПРЕТАЦИЯ:
+======================================================================
+
+1. Лексическое разнообразие:
+   • Максимальное разнообразие: 56.dickinson.txt (TTR = 0.974)
+   • Минимальное разнообразие: 47.dickinson.txt (TTR = 0.474)
+
+2. Длина слов:
+   • Максимальная средняя длина: 55.dickinson.txt (5.339 символов)
+   • Минимальная средняя длина: 26.dickinson.txt (3.028 символов)
+
+3. Общие наблюдения:
+   • Средний TTR всего корпуса составляет 0.733, что указывает на высокое лексическое разнообразие текстов.
+   • Всего в корпусе проанализировано 4972 слов и найдено 3521 уникальных слов.
+
+======================================================================
